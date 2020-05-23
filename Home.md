@@ -22,3 +22,11 @@ I'd like to stay on top of this project so we're not scrambling to finish it at 
 **Panda, 19 May**
 
 --------
+
+Dropped in some videos.  I've got the entire thing on my computer - if the Wiki C team is trying to watch, I can figure out a way to get a copy online for the course. 
+
+I'm able to clip bits and pieces so let me know if you want to have a certain part uploaded.
+
+I've got the captions in a text file as well, so if you're trying to quote or reference certain parts, that's not a problem either.
+
+**Panda, 22 May**
