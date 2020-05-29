@@ -32,3 +32,9 @@ I've got the captions in a text file as well, so if you're trying to quote or re
 **Panda, 22 May**
 
 --------
+
+Dropped Crimson Tide on Google Drive.  Will delete after Course completes.  Started a Google Sheets doc to collaborate on.  Might use that for tracking tasks instead..
+
+**Panda, 28 May**
+
+--------
